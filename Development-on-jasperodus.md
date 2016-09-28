@@ -21,8 +21,8 @@ and get things set up:
 ```
 git clone git@github.com:scampersand/sonos-back.git
 cd sonos-back
-virtualenv-3.5 env
-source env/bin/activate
+mkvirtualenv -p python3 sonos-back
+workon sonos-back
 pip install -r requirements.txt
 ```
 
